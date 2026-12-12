@@ -1,0 +1,27 @@
+main {
+    max-width: 1000px;
+    min-height: 100vh;
+    width: 100%;
+    justify-self: center;
+}
+
+footer {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+}
+
+footer a {
+    text-decoration: none;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+
+@media (min-width: 700px) {
+    footer {
+        flex-direction: row;
+    }
+}
